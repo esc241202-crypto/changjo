@@ -1,0 +1,11 @@
+{
+  "DEFAULT": {
+    "workCounterDeviceId": "D0006",
+    "items": [
+      { "itemCode": "PIPE-50", "itemName": "원형파이프 Ø50" },
+      { "itemCode": "PIPE-80", "itemName": "원형파이프 Ø80" },
+      { "itemCode": "PIPE-100", "itemName": "원형파이프 Ø100" },
+      { "itemCode": "PIPE-150", "itemName": "원형파이프 Ø150" }
+    ]
+  }
+}
